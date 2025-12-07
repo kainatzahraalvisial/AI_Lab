@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result Page</title>
+</head>
+<body>
+    {% if error %}
+        <h2 style="color:red;">{{ error }}</h2>
+    {% else %}
+        <h2>Calculation Result</h2>
+        <p>{{ num1 }} {{ operation }} {{ num2 }} = <strong>{{ result }}</strong></p>
+    {% endif %}
+
+    <br>
+    <a href="/">Back to calculator</a>
+</body>
+</html>
